@@ -66,7 +66,7 @@ def main():
                     print(data)
                     logging.info("Server sent: " + response[1].decode())
                 except UnicodeDecodeError:
-                    with open(r"serverscreen.jpg", "wb") as f:
+                    with open(r"screen.jpg", "wb") as f:
                         f.write(data)
                     print("Photo sent successfully")
                     logging.info("Server sent: Photo sent successfully")
@@ -91,4 +91,5 @@ if __name__ == "__main__":
         level=logging.INFO,
         format="%(asctime)s - %(levelname)s - %(message)s"
     )
+
     main()
