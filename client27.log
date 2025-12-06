@@ -1,0 +1,271 @@
+2025-12-04 17:57:14,567 - INFO - Successfully connected to the server
+2025-12-04 17:57:21,582 - INFO - Disconnected from the server
+2025-12-04 21:21:45,633 - INFO - Successfully connected to the server
+2025-12-04 21:21:54,963 - INFO - User input is: SEND_PHOTO
+2025-12-04 21:21:54,964 - INFO - Sent cmd and data to the server
+2025-12-04 21:21:54,969 - INFO - Received data from server
+2025-12-04 21:21:54,970 - INFO - Disconnected from the server
+2025-12-04 21:23:12,082 - INFO - Successfully connected to the server
+2025-12-04 21:23:20,376 - INFO - User input is: SEND_PHOTO
+2025-12-04 21:23:20,377 - INFO - Sent cmd and data to the server
+2025-12-04 21:24:41,507 - ERROR - received socket error [WinError 10061] No connection could be made because the target machine actively refused it
+2025-12-04 21:24:48,038 - ERROR - received socket error [WinError 10061] No connection could be made because the target machine actively refused it
+2025-12-04 21:25:25,783 - ERROR - received socket error [WinError 10061] No connection could be made because the target machine actively refused it
+2025-12-04 21:27:32,511 - INFO - Successfully connected to the server
+2025-12-04 21:27:41,182 - INFO - User input is: DIR CD
+2025-12-04 21:27:41,182 - INFO - Sent cmd and data to the server
+2025-12-04 21:27:41,184 - INFO - Received data from server
+2025-12-04 21:27:41,184 - INFO - Disconnected from the server
+2025-12-04 21:28:21,463 - INFO - Successfully connected to the server
+2025-12-04 21:28:27,484 - INFO - User input is: DIR CI
+2025-12-04 21:28:27,485 - INFO - Sent cmd and data to the server
+2025-12-04 21:28:27,487 - INFO - Received data from server
+2025-12-04 21:28:27,487 - INFO - Server sent: This directory doesn't exist
+2025-12-04 21:28:32,434 - INFO - User input is: SEND_PHOTO
+2025-12-04 21:28:32,435 - INFO - Sent cmd and data to the server
+2025-12-04 21:28:32,447 - INFO - Received data from server
+2025-12-04 21:28:32,449 - INFO - Server sent: Photo sent successfully
+2025-12-04 21:28:49,747 - INFO - User input is: TAKE_SCREENSHOT
+2025-12-04 21:28:49,747 - INFO - Sent cmd and data to the server
+2025-12-04 21:28:50,084 - INFO - Received data from server
+2025-12-04 21:28:50,084 - INFO - Server sent: Printscreen has been saved successfully
+2025-12-04 21:29:08,331 - INFO - User input is: DELETE C:\Users\Lenovo\PyCharmMiscProject\serverscreen.jpg
+2025-12-04 21:29:08,331 - INFO - Sent cmd and data to the server
+2025-12-04 21:29:08,334 - INFO - Received data from server
+2025-12-04 21:29:08,334 - INFO - Server sent: The file has been deleted
+2025-12-04 21:29:28,683 - INFO - User input is: SEND_PHOTO
+2025-12-04 21:29:28,683 - INFO - Sent cmd and data to the server
+2025-12-04 21:29:28,687 - INFO - Received data from server
+2025-12-04 21:29:28,691 - INFO - Server sent: Photo sent successfully
+2025-12-04 21:29:44,783 - INFO - User input is: EXIT
+2025-12-04 21:29:44,783 - INFO - Sent cmd and data to the server
+2025-12-04 21:29:44,784 - INFO - Received data from server
+2025-12-04 21:29:44,784 - INFO - Server sent: The server has disconnected
+2025-12-04 21:29:44,784 - INFO - Disconnected from the server
+2025-12-04 21:32:29,624 - INFO - Successfully connected to the server
+2025-12-04 21:32:35,302 - INFO - User input is: SEND_PHOTO
+2025-12-04 21:32:35,303 - INFO - Sent cmd and data to the server
+2025-12-04 21:32:35,305 - INFO - Received data from server
+2025-12-04 21:32:35,310 - INFO - Server sent: Photo sent successfully
+2025-12-04 21:32:40,747 - INFO - User input is: TAKE_SCREENSHOT
+2025-12-04 21:32:40,747 - INFO - Sent cmd and data to the server
+2025-12-04 21:32:40,904 - INFO - Received data from server
+2025-12-04 21:32:40,904 - INFO - Server sent: Printscreen has been saved successfully
+2025-12-04 22:06:48,558 - INFO - Disconnected from the server
+2025-12-04 22:06:50,340 - INFO - Successfully connected to the server
+2025-12-04 22:07:01,962 - INFO - User input is: SEND_PHOTO
+2025-12-04 22:07:01,962 - INFO - CLIENT: converted data to bytes
+2025-12-04 22:07:01,962 - INFO - CLIENT: converted header to bytes
+2025-12-04 22:07:01,964 - INFO - CLIENT: sent header and data
+2025-12-04 22:07:01,965 - INFO - Sent cmd and data to the server
+2025-12-04 22:07:01,969 - INFO - CLIENT: received length
+2025-12-04 22:07:01,969 - INFO - CLIENT: received body of message
+2025-12-04 22:07:01,969 - INFO - CLIENT: separated the body to cmd and data
+2025-12-04 22:07:01,971 - INFO - CLIENT: returned cmd and data
+2025-12-04 22:07:01,971 - INFO - Received data from server
+2025-12-04 22:07:01,973 - INFO - Server sent: Photo sent successfully
+2025-12-04 22:09:02,778 - INFO - User input is: TAKE_SCREENSHOT
+2025-12-04 22:09:02,778 - INFO - CLIENT: converted data to bytes
+2025-12-04 22:09:02,778 - INFO - CLIENT: converted header to bytes
+2025-12-04 22:09:02,779 - INFO - CLIENT: sent header and data
+2025-12-04 22:09:02,780 - INFO - Sent cmd and data to the server
+2025-12-04 22:09:02,917 - INFO - CLIENT: received length
+2025-12-04 22:09:02,917 - INFO - CLIENT: received body of message
+2025-12-04 22:09:02,917 - INFO - CLIENT: separated the body to cmd and data
+2025-12-04 22:09:02,917 - INFO - CLIENT: returned cmd and data
+2025-12-04 22:09:02,917 - INFO - Received data from server
+2025-12-04 22:09:02,917 - INFO - Server sent: Printscreen has been saved successfully
+2025-12-04 22:14:39,497 - INFO - Disconnected from the server
+2025-12-04 22:14:39,868 - INFO - Successfully connected to the server
+2025-12-04 22:14:45,214 - INFO - User input is: SEND_PHOTO
+2025-12-04 22:14:45,215 - INFO - converted data to bytes
+2025-12-04 22:14:45,215 - INFO - converted header to bytes
+2025-12-04 22:14:45,215 - INFO - sent header and data
+2025-12-04 22:14:45,215 - INFO - Sent cmd and data to the server
+2025-12-04 22:14:45,218 - INFO - received length
+2025-12-04 22:14:45,234 - INFO - received body of message
+2025-12-04 22:14:45,234 - INFO - separated the body to cmd and data
+2025-12-04 22:14:45,234 - INFO - returned cmd and data
+2025-12-04 22:14:45,235 - INFO - Received data from server
+2025-12-04 22:14:45,237 - INFO - Server sent: Photo sent successfully
+2025-12-04 22:17:23,224 - INFO - User input is: SEND_PHOTO
+2025-12-04 22:17:23,224 - INFO - converted data to bytes
+2025-12-04 22:17:23,224 - INFO - converted header to bytes
+2025-12-04 22:17:23,226 - INFO - sent header and data
+2025-12-04 22:17:23,226 - INFO - Sent cmd and data to the server
+2025-12-04 22:17:23,229 - INFO - received length
+2025-12-04 22:17:23,231 - INFO - received body of message
+2025-12-04 22:17:23,231 - INFO - separated the body to cmd and data
+2025-12-04 22:17:23,231 - INFO - returned cmd and data
+2025-12-04 22:17:23,232 - INFO - Received data from server
+2025-12-04 22:17:23,235 - INFO - Server sent: Photo sent successfully
+2025-12-04 22:32:22,773 - INFO - User input is: EXIT
+2025-12-04 22:32:22,774 - INFO - converted data to bytes
+2025-12-04 22:32:22,774 - INFO - converted header to bytes
+2025-12-04 22:32:22,776 - INFO - sent header and data
+2025-12-04 22:32:22,776 - INFO - Sent cmd and data to the server
+2025-12-04 22:32:22,777 - ERROR - received connection error[WinError 10054] An existing connection was forcibly closed by the remote host
+2025-12-04 22:32:22,777 - INFO - Received data from server
+2025-12-04 22:32:22,778 - INFO - Disconnected from the server
+2025-12-04 22:35:49,360 - INFO - Successfully connected to the server
+2025-12-04 22:35:55,841 - INFO - User input is: SEND_PHOTO
+2025-12-04 22:35:55,842 - INFO - PROTOCOL: converted data to bytes
+2025-12-04 22:35:55,842 - INFO - PROTOCOL: converted header to bytes
+2025-12-04 22:35:55,844 - INFO - PROTOCOL: sent header and data
+2025-12-04 22:35:55,844 - INFO - Sent cmd and data to the server
+2025-12-04 22:35:55,850 - INFO - PROTOCOL: received length
+2025-12-04 22:35:55,871 - INFO - PROTOCOL: received body of message
+2025-12-04 22:35:55,871 - INFO - PROTOCOL: separated the body to cmd and data
+2025-12-04 22:35:55,872 - INFO - PROTOCOL: returned cmd and data
+2025-12-04 22:35:55,872 - INFO - Received data from server
+2025-12-04 22:35:55,875 - INFO - Server sent: Photo sent successfully
+2025-12-04 22:38:37,287 - INFO - User input is: EXIT
+2025-12-04 22:38:37,287 - INFO - PROTOCOL: converted data to bytes
+2025-12-04 22:38:37,288 - INFO - PROTOCOL: converted header to bytes
+2025-12-04 22:38:37,289 - INFO - PROTOCOL: sent header and data
+2025-12-04 22:38:37,289 - INFO - Sent cmd and data to the server
+2025-12-04 22:38:37,291 - INFO - PROTOCOL: received length
+2025-12-04 22:38:37,291 - INFO - PROTOCOL: received body of message
+2025-12-04 22:38:37,292 - INFO - PROTOCOL: separated the body to cmd and data
+2025-12-04 22:38:37,292 - INFO - PROTOCOL: returned cmd and data
+2025-12-04 22:38:37,292 - INFO - Received data from server
+2025-12-04 22:38:37,292 - INFO - Server sent: The server has disconnected
+2025-12-04 22:38:37,294 - INFO - Disconnected from the server
+2025-12-06 19:44:45,911 - INFO - Successfully connected to the server
+2025-12-06 19:44:55,567 - INFO - User input is: TAKE_SCREENSHOT
+2025-12-06 19:44:55,567 - INFO - PROTOCOL: converted data to bytes
+2025-12-06 19:44:55,567 - INFO - PROTOCOL: converted header to bytes
+2025-12-06 19:44:55,568 - INFO - PROTOCOL: sent header and data
+2025-12-06 19:44:55,569 - INFO - Sent cmd and data to the server
+2025-12-06 19:44:57,854 - INFO - PROTOCOL: received length
+2025-12-06 19:44:57,854 - INFO - PROTOCOL: received body of message
+2025-12-06 19:44:57,855 - INFO - PROTOCOL: separated the body to cmd and data
+2025-12-06 19:44:57,855 - INFO - PROTOCOL: returned cmd and data
+2025-12-06 19:44:57,855 - INFO - Received data from server
+2025-12-06 19:44:57,855 - INFO - Server sent: Printscreen has been saved successfully
+2025-12-06 19:45:32,771 - INFO - User input is: SEND_PHOTO
+2025-12-06 19:45:32,771 - INFO - PROTOCOL: converted data to bytes
+2025-12-06 19:45:32,771 - INFO - PROTOCOL: converted header to bytes
+2025-12-06 19:45:32,772 - INFO - PROTOCOL: sent header and data
+2025-12-06 19:45:32,772 - INFO - Sent cmd and data to the server
+2025-12-06 19:45:32,800 - INFO - PROTOCOL: received length
+2025-12-06 19:45:32,801 - INFO - PROTOCOL: received body of message
+2025-12-06 19:45:32,801 - INFO - PROTOCOL: separated the body to cmd and data
+2025-12-06 19:45:32,801 - INFO - PROTOCOL: returned cmd and data
+2025-12-06 19:45:32,802 - INFO - Received data from server
+2025-12-06 19:45:32,802 - INFO - Server sent: PrintScreen could not be saved
+2025-12-06 19:46:15,259 - INFO - User input is: EXIT
+2025-12-06 19:46:15,260 - INFO - PROTOCOL: converted data to bytes
+2025-12-06 19:46:15,260 - INFO - PROTOCOL: converted header to bytes
+2025-12-06 19:46:15,261 - INFO - PROTOCOL: sent header and data
+2025-12-06 19:46:15,261 - INFO - Sent cmd and data to the server
+2025-12-06 19:46:15,264 - INFO - PROTOCOL: received length
+2025-12-06 19:46:15,264 - INFO - PROTOCOL: received body of message
+2025-12-06 19:46:15,265 - INFO - PROTOCOL: separated the body to cmd and data
+2025-12-06 19:46:15,265 - INFO - PROTOCOL: returned cmd and data
+2025-12-06 19:46:15,265 - INFO - Received data from server
+2025-12-06 19:46:15,265 - INFO - Server sent: The server has disconnected
+2025-12-06 19:46:15,266 - INFO - Disconnected from the server
+2025-12-06 19:46:59,251 - INFO - Successfully connected to the server
+2025-12-06 19:47:05,823 - INFO - User input is: TAKE_SCREENSHOT
+2025-12-06 19:47:05,824 - INFO - PROTOCOL: converted data to bytes
+2025-12-06 19:47:05,824 - INFO - PROTOCOL: converted header to bytes
+2025-12-06 19:47:05,825 - INFO - PROTOCOL: sent header and data
+2025-12-06 19:47:05,826 - INFO - Sent cmd and data to the server
+2025-12-06 19:47:06,000 - INFO - PROTOCOL: received length
+2025-12-06 19:47:06,001 - INFO - PROTOCOL: received body of message
+2025-12-06 19:47:06,001 - INFO - PROTOCOL: separated the body to cmd and data
+2025-12-06 19:47:06,001 - INFO - PROTOCOL: returned cmd and data
+2025-12-06 19:47:06,001 - INFO - Received data from server
+2025-12-06 19:47:06,001 - INFO - Server sent: Printscreen has been saved successfully
+2025-12-06 19:47:44,756 - INFO - User input is: SEND_PHOTO
+2025-12-06 19:47:44,756 - INFO - PROTOCOL: converted data to bytes
+2025-12-06 19:47:44,757 - INFO - PROTOCOL: converted header to bytes
+2025-12-06 19:47:44,758 - INFO - PROTOCOL: sent header and data
+2025-12-06 19:47:44,758 - INFO - Sent cmd and data to the server
+2025-12-06 19:47:44,763 - INFO - PROTOCOL: received length
+2025-12-06 19:47:44,763 - INFO - PROTOCOL: received body of message
+2025-12-06 19:47:44,764 - INFO - PROTOCOL: separated the body to cmd and data
+2025-12-06 19:47:44,764 - INFO - PROTOCOL: returned cmd and data
+2025-12-06 19:47:44,764 - INFO - Received data from server
+2025-12-06 19:47:44,766 - INFO - Server sent: Photo sent successfully
+2025-12-06 19:47:59,266 - INFO - User input is: DELETE C:\Users\Lenovo\PyCharmMiscProject\t.txt
+2025-12-06 19:47:59,266 - INFO - PROTOCOL: converted data to bytes
+2025-12-06 19:47:59,266 - INFO - PROTOCOL: converted header to bytes
+2025-12-06 19:47:59,268 - INFO - PROTOCOL: sent header and data
+2025-12-06 19:47:59,268 - INFO - Sent cmd and data to the server
+2025-12-06 19:47:59,279 - INFO - PROTOCOL: received length
+2025-12-06 19:47:59,279 - INFO - PROTOCOL: received body of message
+2025-12-06 19:47:59,280 - INFO - PROTOCOL: separated the body to cmd and data
+2025-12-06 19:47:59,280 - INFO - PROTOCOL: returned cmd and data
+2025-12-06 19:47:59,280 - INFO - Received data from server
+2025-12-06 19:47:59,281 - INFO - Server sent: The file has been deleted
+2025-12-06 19:48:28,522 - INFO - User input is: EXECUTE C:\Users\Lenovo\AppData\Roaming\Zoom\bin\Zoom.exe
+2025-12-06 19:48:28,523 - INFO - PROTOCOL: converted data to bytes
+2025-12-06 19:48:28,523 - INFO - PROTOCOL: converted header to bytes
+2025-12-06 19:48:28,523 - INFO - PROTOCOL: sent header and data
+2025-12-06 19:48:28,524 - INFO - Sent cmd and data to the server
+2025-12-06 19:49:02,266 - INFO - PROTOCOL: received length
+2025-12-06 19:49:02,267 - INFO - PROTOCOL: received body of message
+2025-12-06 19:49:02,267 - INFO - PROTOCOL: separated the body to cmd and data
+2025-12-06 19:49:02,267 - INFO - PROTOCOL: returned cmd and data
+2025-12-06 19:49:02,267 - INFO - Received data from server
+2025-12-06 19:49:02,268 - INFO - Server sent: The app has been opened successfully
+2025-12-06 19:49:02,660 - INFO - Disconnected from the server
+2025-12-06 19:49:08,583 - INFO - Successfully connected to the server
+2025-12-06 19:49:31,159 - INFO - User input is: DIR C:\Users\Lenovo\PyCharmMiscProject
+2025-12-06 19:49:31,159 - INFO - PROTOCOL: converted data to bytes
+2025-12-06 19:49:31,159 - INFO - PROTOCOL: converted header to bytes
+2025-12-06 19:49:31,160 - INFO - PROTOCOL: sent header and data
+2025-12-06 19:49:31,160 - INFO - Sent cmd and data to the server
+2025-12-06 19:50:05,019 - ERROR - received socket error [WinError 10061] No connection could be made because the target machine actively refused it
+2025-12-06 19:50:14,086 - ERROR - received socket error [WinError 10061] No connection could be made because the target machine actively refused it
+2025-12-06 19:50:30,375 - INFO - Successfully connected to the server
+2025-12-06 19:50:52,619 - INFO - User input is: DIR C:\Users\Lenovo\PyCharmMiscProject
+2025-12-06 19:50:52,620 - INFO - PROTOCOL: converted data to bytes
+2025-12-06 19:50:52,620 - INFO - PROTOCOL: converted header to bytes
+2025-12-06 19:50:52,621 - INFO - PROTOCOL: sent header and data
+2025-12-06 19:50:52,621 - INFO - Sent cmd and data to the server
+2025-12-06 19:50:52,625 - INFO - PROTOCOL: received length
+2025-12-06 19:50:52,625 - INFO - PROTOCOL: received body of message
+2025-12-06 19:50:52,626 - INFO - PROTOCOL: separated the body to cmd and data
+2025-12-06 19:50:52,626 - INFO - PROTOCOL: returned cmd and data
+2025-12-06 19:50:52,626 - INFO - Received data from server
+2025-12-06 19:50:52,626 - INFO - Server sent: C:\Users\Lenovo\PyCharmMiscProject\!.py
+C:\Users\Lenovo\PyCharmMiscProject\1.txt
+C:\Users\Lenovo\PyCharmMiscProject\2.6 client.LOG
+C:\Users\Lenovo\PyCharmMiscProject\2.6 client.py
+C:\Users\Lenovo\PyCharmMiscProject\2.6.py
+C:\Users\Lenovo\PyCharmMiscProject\c.txt
+C:\Users\Lenovo\PyCharmMiscProject\client2-7.py
+C:\Users\Lenovo\PyCharmMiscProject\client27.log
+C:\Users\Lenovo\PyCharmMiscProject\client_p.jpg
+C:\Users\Lenovo\PyCharmMiscProject\encrypted_msg.txt
+C:\Users\Lenovo\PyCharmMiscProject\encryption_app.log
+C:\Users\Lenovo\PyCharmMiscProject\functions.log
+C:\Users\Lenovo\PyCharmMiscProject\functions.py
+C:\Users\Lenovo\PyCharmMiscProject\functions27.log
+C:\Users\Lenovo\PyCharmMiscProject\functions27.py
+C:\Users\Lenovo\PyCharmMiscProject\protocol.log
+C:\Users\Lenovo\PyCharmMiscProject\protocol.py
+C:\Users\Lenovo\PyCharmMiscProject\PyCharmMiscProject.iml
+C:\Users\Lenovo\PyCharmMiscProject\screen.jpg
+C:\Users\Lenovo\PyCharmMiscProject\script.py
+C:\Users\Lenovo\PyCharmMiscProject\Server-Client.log
+C:\Users\Lenovo\PyCharmMiscProject\server.log
+C:\Users\Lenovo\PyCharmMiscProject\server.py
+C:\Users\Lenovo\PyCharmMiscProject\server2-7.py
+C:\Users\Lenovo\PyCharmMiscProject\server27.log
+C:\Users\Lenovo\PyCharmMiscProject\serverscreen.jpg
+2025-12-06 19:50:55,598 - INFO - User input is: EXIT
+2025-12-06 19:50:55,599 - INFO - PROTOCOL: converted data to bytes
+2025-12-06 19:50:55,599 - INFO - PROTOCOL: converted header to bytes
+2025-12-06 19:50:55,600 - INFO - PROTOCOL: sent header and data
+2025-12-06 19:50:55,601 - INFO - Sent cmd and data to the server
+2025-12-06 19:50:55,603 - INFO - PROTOCOL: received length
+2025-12-06 19:50:55,603 - INFO - PROTOCOL: received body of message
+2025-12-06 19:50:55,604 - INFO - PROTOCOL: separated the body to cmd and data
+2025-12-06 19:50:55,604 - INFO - PROTOCOL: returned cmd and data
+2025-12-06 19:50:55,604 - INFO - Received data from server
+2025-12-06 19:50:55,605 - INFO - Server sent: The server has disconnected
+2025-12-06 19:50:55,605 - INFO - Disconnected from the server

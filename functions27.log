@@ -1,0 +1,82 @@
+2025-12-03 15:41:29,907 - INFO - The file has been deleted
+2025-12-03 15:42:32,314 - ERROR - The file has been deleted
+2025-12-04 21:33:02,110 - INFO - The file has been copied successfully
+2025-12-04 21:33:02,114 - ERROR - both files does not exists
+2025-12-04 21:33:02,114 - ERROR - The file 'C:\Users\Lenovo\PyCharmMiscProject\assert_directory\imaginary_file1.txt' does not exists
+2025-12-04 21:33:02,114 - ERROR - The file 'C:\Users\Lenovo\PyCharmMiscProject\assert_directory\imaginary_file2.txt' does not exists
+2025-12-04 21:33:02,115 - ERROR - Both files are the same
+2025-12-04 21:33:02,116 - INFO - The file has been deleted
+2025-12-04 21:33:02,117 - INFO - Dir completed successfully
+2025-12-04 21:33:02,119 - INFO - Assertions completed successfully
+2025-12-04 22:06:35,772 - INFO - The file has been copied successfully
+2025-12-04 22:06:35,775 - ERROR - both files does not exists
+2025-12-04 22:06:35,776 - ERROR - The file 'C:\Users\Lenovo\PyCharmMiscProject\assert_directory\imaginary_file1.txt' does not exists
+2025-12-04 22:06:35,776 - ERROR - The file 'C:\Users\Lenovo\PyCharmMiscProject\assert_directory\imaginary_file2.txt' does not exists
+2025-12-04 22:06:35,777 - ERROR - Both files are the same
+2025-12-04 22:06:35,778 - INFO - The file has been deleted
+2025-12-04 22:06:35,779 - INFO - Dir completed successfully
+2025-12-04 22:06:35,779 - INFO - Assertions completed successfully
+2025-12-04 22:42:51,203 - INFO - Assertions completed successfully
+2025-12-04 23:00:04,895 - INFO - The file has been copied successfully
+2025-12-04 23:00:04,899 - ERROR - both files does not exists
+2025-12-04 23:00:04,899 - ERROR - The file './assert_directory\imaginary_file1.txt' does not exists
+2025-12-04 23:00:04,899 - ERROR - The file './assert_directory\imaginary_file2.txt' does not exists
+2025-12-04 23:00:04,900 - ERROR - Both files are the same
+2025-12-04 23:00:04,900 - INFO - The file has been deleted
+2025-12-04 23:00:04,901 - ERROR - This directory doesn't exist
+2025-12-04 23:00:24,254 - INFO - The file has been copied successfully
+2025-12-04 23:00:24,257 - ERROR - both files does not exists
+2025-12-04 23:00:24,257 - ERROR - The file './assert_directory\imaginary_file1.txt' does not exists
+2025-12-04 23:00:24,258 - ERROR - The file './assert_directory\imaginary_file2.txt' does not exists
+2025-12-04 23:00:24,258 - ERROR - Both files are the same
+2025-12-04 23:00:24,258 - INFO - The file has been deleted
+2025-12-04 23:00:24,259 - INFO - Dir completed successfully
+2025-12-04 23:00:41,640 - INFO - The file has been copied successfully
+2025-12-04 23:00:41,642 - ERROR - both files does not exists
+2025-12-04 23:00:41,644 - ERROR - The file './assert_directory\imaginary_file1.txt' does not exists
+2025-12-04 23:00:41,644 - ERROR - The file './assert_directory\imaginary_file2.txt' does not exists
+2025-12-04 23:00:41,644 - ERROR - Both files are the same
+2025-12-04 23:00:41,645 - INFO - The file has been deleted
+2025-12-04 23:00:41,646 - INFO - Dir completed successfully
+2025-12-04 23:00:41,646 - INFO - Assertions completed successfully
+2025-12-04 23:35:31,142 - INFO - Could not execute assertions due toa problem caused by attempting to override anexisting directory
+2025-12-04 23:35:31,143 - INFO - Assertions completed successfully
+2025-12-04 23:38:01,122 - INFO - The file has been copied successfully
+2025-12-04 23:38:01,132 - ERROR - This app doesn't exists
+2025-12-04 23:38:01,133 - ERROR - The file './assert_directory\imaginary_file1.txt' does not exists
+2025-12-04 23:38:01,133 - ERROR - The file './assert_directory\imaginary_file2.txt' does not exists
+2025-12-04 23:38:01,133 - INFO - Could not execute previous asserts because the existing file may impact the asserts results
+2025-12-04 23:38:01,134 - ERROR - Both files are the same
+2025-12-04 23:38:01,134 - INFO - The file has been deleted
+2025-12-04 23:38:01,135 - INFO - Dir completed successfully
+2025-12-04 23:38:45,557 - INFO - Could not execute assertions due toa problem caused by attempting to override an existing directory
+2025-12-04 23:38:45,557 - INFO - Assertions completed successfully
+2025-12-04 23:40:34,317 - INFO - Could not execute assertions due toa problem caused by attempting to override an existing directory
+2025-12-04 23:40:34,318 - INFO - Assertions completed successfully
+2025-12-04 23:41:11,248 - INFO - The file has been copied successfully
+2025-12-04 23:41:11,253 - ERROR - This app doesn't exists
+2025-12-04 23:41:11,253 - ERROR - The file './assert_directory\imaginary_file1.txt' does not exists
+2025-12-04 23:41:11,253 - ERROR - The file './assert_directory\imaginary_file2.txt' does not exists
+2025-12-04 23:41:11,254 - ERROR - both files does not exists
+2025-12-04 23:41:11,254 - ERROR - Both files are the same
+2025-12-04 23:41:11,255 - INFO - The file has been deleted
+2025-12-04 23:41:11,256 - INFO - Dir completed successfully
+2025-12-04 23:41:11,258 - INFO - Assertions completed successfully
+2025-12-06 19:44:32,788 - INFO - The file has been copied successfully
+2025-12-06 19:44:32,792 - ERROR - This app doesn't exists
+2025-12-06 19:44:32,793 - ERROR - The file './assert_directory\imaginary_file1.txt' does not exists
+2025-12-06 19:44:32,794 - ERROR - The file './assert_directory\imaginary_file2.txt' does not exists
+2025-12-06 19:44:32,794 - ERROR - both files does not exists
+2025-12-06 19:44:32,795 - ERROR - Both files are the same
+2025-12-06 19:44:32,797 - INFO - The file has been deleted
+2025-12-06 19:44:32,800 - INFO - Dir completed successfully
+2025-12-06 19:44:32,803 - INFO - Assertions completed successfully
+2025-12-06 20:57:44,669 - INFO - The file has been copied successfully
+2025-12-06 20:57:44,670 - ERROR - This app doesn't exists
+2025-12-06 20:57:44,671 - ERROR - The file './assert_directory\imaginary_file1.txt' does not exists
+2025-12-06 20:57:44,671 - ERROR - The file './assert_directory\imaginary_file2.txt' does not exists
+2025-12-06 20:57:44,672 - ERROR - both files does not exists
+2025-12-06 20:57:44,672 - ERROR - Both files are the same
+2025-12-06 20:57:44,674 - INFO - The file has been deleted
+2025-12-06 20:57:44,675 - INFO - Dir completed successfully
+2025-12-06 20:57:44,678 - INFO - Assertions completed successfully

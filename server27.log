@@ -1,0 +1,102 @@
+2025-12-04 22:16:40,596 - ERROR - received socket error on server socket[WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2025-12-04 22:33:00,209 - INFO - The server is running
+2025-12-04 22:33:04,159 - ERROR - received socket error on server socket[WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2025-12-04 22:33:26,793 - ERROR - received socket error on server socket[WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2025-12-04 22:33:40,012 - ERROR - received socket error on server socket[WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2025-12-04 22:35:42,713 - INFO - The server is running
+2025-12-04 22:35:55,844 - INFO - PROTOCOL: received length
+2025-12-04 22:35:55,845 - INFO - PROTOCOL: received body of message
+2025-12-04 22:35:55,845 - INFO - PROTOCOL: separated the body to cmd and data
+2025-12-04 22:35:55,845 - INFO - PROTOCOL: returned cmd with no data
+2025-12-04 22:35:55,845 - INFO - Successfully received cmd and data from the client
+2025-12-04 22:35:55,848 - INFO - PROTOCOL: data is binary
+2025-12-04 22:35:55,849 - INFO - PROTOCOL: converted header to bytes
+2025-12-04 22:35:55,850 - INFO - PROTOCOL: sent header and data
+2025-12-04 22:38:37,289 - INFO - PROTOCOL: received length
+2025-12-04 22:38:37,289 - INFO - PROTOCOL: received body of message
+2025-12-04 22:38:37,290 - INFO - PROTOCOL: separated the body to cmd and data
+2025-12-04 22:38:37,290 - INFO - PROTOCOL: returned cmd with no data
+2025-12-04 22:38:37,290 - INFO - Successfully received cmd and data from the client
+2025-12-04 22:38:37,290 - INFO - PROTOCOL: converted data to bytes
+2025-12-04 22:38:37,290 - INFO - PROTOCOL: converted header to bytes
+2025-12-04 22:38:37,291 - INFO - PROTOCOL: sent header and data
+2025-12-04 22:38:37,292 - INFO - The server has disconnected from the client
+2025-12-06 19:44:13,837 - INFO - The server is running
+2025-12-06 19:44:55,568 - INFO - PROTOCOL: received length
+2025-12-06 19:44:55,569 - INFO - PROTOCOL: received body of message
+2025-12-06 19:44:55,569 - INFO - PROTOCOL: separated the body to cmd and data
+2025-12-06 19:44:55,569 - INFO - PROTOCOL: returned cmd with no data
+2025-12-06 19:44:55,569 - INFO - Successfully received cmd and data from the client
+2025-12-06 19:44:57,853 - INFO - PROTOCOL: converted data to bytes
+2025-12-06 19:44:57,853 - INFO - PROTOCOL: converted header to bytes
+2025-12-06 19:44:57,854 - INFO - PROTOCOL: sent header and data
+2025-12-06 19:45:32,775 - INFO - PROTOCOL: received length
+2025-12-06 19:45:32,776 - INFO - PROTOCOL: received body of message
+2025-12-06 19:45:32,776 - INFO - PROTOCOL: separated the body to cmd and data
+2025-12-06 19:45:32,776 - INFO - PROTOCOL: returned cmd with no data
+2025-12-06 19:45:32,776 - INFO - Successfully received cmd and data from the client
+2025-12-06 19:45:32,777 - INFO - PROTOCOL: data is binary
+2025-12-06 19:45:32,777 - INFO - PROTOCOL: converted header to bytes
+2025-12-06 19:45:32,777 - INFO - PROTOCOL: sent header and data
+2025-12-06 19:46:15,261 - INFO - PROTOCOL: received length
+2025-12-06 19:46:15,261 - INFO - PROTOCOL: received body of message
+2025-12-06 19:46:15,262 - INFO - PROTOCOL: separated the body to cmd and data
+2025-12-06 19:46:15,262 - INFO - PROTOCOL: returned cmd with no data
+2025-12-06 19:46:15,262 - INFO - Successfully received cmd and data from the client
+2025-12-06 19:46:15,262 - INFO - PROTOCOL: converted data to bytes
+2025-12-06 19:46:15,263 - INFO - PROTOCOL: converted header to bytes
+2025-12-06 19:46:15,263 - INFO - PROTOCOL: sent header and data
+2025-12-06 19:46:15,272 - INFO - The server has disconnected from the client
+2025-12-06 19:46:54,081 - INFO - The server is running
+2025-12-06 19:47:05,825 - INFO - PROTOCOL: received length
+2025-12-06 19:47:05,826 - INFO - PROTOCOL: received body of message
+2025-12-06 19:47:05,826 - INFO - PROTOCOL: separated the body to cmd and data
+2025-12-06 19:47:05,827 - INFO - PROTOCOL: returned cmd with no data
+2025-12-06 19:47:05,827 - INFO - Successfully received cmd and data from the client
+2025-12-06 19:47:06,000 - INFO - PROTOCOL: converted data to bytes
+2025-12-06 19:47:06,000 - INFO - PROTOCOL: converted header to bytes
+2025-12-06 19:47:06,000 - INFO - PROTOCOL: sent header and data
+2025-12-06 19:47:44,758 - INFO - PROTOCOL: received length
+2025-12-06 19:47:44,759 - INFO - PROTOCOL: received body of message
+2025-12-06 19:47:44,759 - INFO - PROTOCOL: separated the body to cmd and data
+2025-12-06 19:47:44,759 - INFO - PROTOCOL: returned cmd with no data
+2025-12-06 19:47:44,759 - INFO - Successfully received cmd and data from the client
+2025-12-06 19:47:44,761 - INFO - PROTOCOL: data is binary
+2025-12-06 19:47:44,762 - INFO - PROTOCOL: converted header to bytes
+2025-12-06 19:47:44,763 - INFO - PROTOCOL: sent header and data
+2025-12-06 19:47:59,269 - INFO - PROTOCOL: received length
+2025-12-06 19:47:59,269 - INFO - PROTOCOL: received body of message
+2025-12-06 19:47:59,269 - INFO - PROTOCOL: separated the body to cmd and data
+2025-12-06 19:47:59,269 - INFO - PROTOCOL: returned cmd and data
+2025-12-06 19:47:59,270 - INFO - Successfully received cmd and data from the client
+2025-12-06 19:47:59,277 - INFO - The file has been deleted
+2025-12-06 19:47:59,278 - INFO - PROTOCOL: converted data to bytes
+2025-12-06 19:47:59,278 - INFO - PROTOCOL: converted header to bytes
+2025-12-06 19:47:59,278 - INFO - PROTOCOL: sent header and data
+2025-12-06 19:48:28,523 - INFO - PROTOCOL: received length
+2025-12-06 19:48:28,524 - INFO - PROTOCOL: received body of message
+2025-12-06 19:48:28,524 - INFO - PROTOCOL: separated the body to cmd and data
+2025-12-06 19:48:28,524 - INFO - PROTOCOL: returned cmd and data
+2025-12-06 19:48:28,524 - INFO - Successfully received cmd and data from the client
+2025-12-06 19:49:02,263 - INFO - PROTOCOL: converted data to bytes
+2025-12-06 19:49:02,265 - INFO - PROTOCOL: converted header to bytes
+2025-12-06 19:49:02,268 - INFO - PROTOCOL: sent header and data
+2025-12-06 19:50:17,013 - INFO - The server has disconnected from the client
+2025-12-06 19:50:27,015 - INFO - The server is running
+2025-12-06 19:50:52,621 - INFO - PROTOCOL: received length
+2025-12-06 19:50:52,621 - INFO - PROTOCOL: received body of message
+2025-12-06 19:50:52,622 - INFO - PROTOCOL: separated the body to cmd and data
+2025-12-06 19:50:52,622 - INFO - PROTOCOL: returned cmd and data
+2025-12-06 19:50:52,622 - INFO - Successfully received cmd and data from the client
+2025-12-06 19:50:52,624 - INFO - PROTOCOL: converted data to bytes
+2025-12-06 19:50:52,625 - INFO - PROTOCOL: converted header to bytes
+2025-12-06 19:50:52,625 - INFO - PROTOCOL: sent header and data
+2025-12-06 19:50:55,600 - INFO - PROTOCOL: received length
+2025-12-06 19:50:55,601 - INFO - PROTOCOL: received body of message
+2025-12-06 19:50:55,601 - INFO - PROTOCOL: separated the body to cmd and data
+2025-12-06 19:50:55,601 - INFO - PROTOCOL: returned cmd with no data
+2025-12-06 19:50:55,602 - INFO - Successfully received cmd and data from the client
+2025-12-06 19:50:55,602 - INFO - PROTOCOL: converted data to bytes
+2025-12-06 19:50:55,602 - INFO - PROTOCOL: converted header to bytes
+2025-12-06 19:50:55,603 - INFO - PROTOCOL: sent header and data
+2025-12-06 19:50:55,604 - INFO - The server has disconnected from the client
